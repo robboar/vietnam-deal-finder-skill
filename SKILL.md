@@ -77,10 +77,22 @@ Finds the most advantageous deals for any product request, restricted to Vietnam
 - Never attempt login to any marketplace.
 - When results are thin, return the direct search URLs so the user can open them in the app.
 
-## Common Search URLs
+## Common Search URLs (direct links)
 
-- Shopee: `https://shopee.vn/search?keyword=QUERY`
-- Lazada: `https://www.lazada.vn/catalog/?q=QUERY`
-- Tiki: `https://tiki.vn/search?q=QUERY`
+Always prefer these exact search endpoints (replace QUERY with URL-encoded product name):
 
-See `references/platforms.md` for platform strengths and voucher tips.
+- **Shopee**: `https://shopee.vn/search?keyword=QUERY`
+- **Lazada**: `https://www.lazada.vn/catalog/?q=QUERY`
+- **Tiki**: `https://tiki.vn/search?q=QUERY`
+- **Chợ Tốt**: `https://www.chotot.com/toan-quoc/mua-ban?q=QUERY`
+- **Facebook Marketplace (Hanoi)**: `https://www.facebook.com/marketplace/hanoi/search/?query=QUERY`
+- **Klook (activities / rentals)**: `https://www.klook.com/search/?query=QUERY`
+- **KKday**: `https://www.kkday.com/en/search?q=QUERY`
+
+For services (tours, rentals, experiences):
+- Search Klook, KKday, Tripmap, GetYourGuide, Viator in parallel with marketplace searches.
+- Direct example patterns:
+  - Motorbike rental Sapa: `https://www.klook.com/activity/43941-motorbike-rental-sapa/`
+  - Half-day dirt bike Sapa: `https://www.kkday.com/en-nz/product/924484`
+
+See `references/platforms.md` for full platform list, strengths, and more direct links.
