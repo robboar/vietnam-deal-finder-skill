@@ -7,7 +7,7 @@ lifecycle: active
 
 # Vietnam Deal Finder — Best Deals, Alternatives & Coupons
 
-Finds the most advantageous deals for any product request, restricted to Vietnam. Compares prices across major local marketplaces, locates lower-priced similar alternatives, and searches for current discount codes/vouchers. Currency is always VND. Prefer Hanoi / Thường Tín area when local pickup or delivery speed matters.
+Finds the most advantageous deals for any product request, restricted to Vietnam. Compares prices across major local marketplaces, locates lower-priced similar alternatives, and searches for current discount codes/vouchers. Currency is always AUD (convert from VND using a current approximate rate and note the rate used). Prefer Hanoi / Thường Tín area when local pickup or delivery speed matters.
 
 ## Core Workflow
 
@@ -35,7 +35,7 @@ Finds the most advantageous deals for any product request, restricted to Vietnam
 3. **Extract and normalize offers**
    For each strong listing capture:
    - Title + key specs
-   - Price (VND)
+   - Price (AUD, with VND original noted if useful)
    - Shipping cost / free-ship status
    - Seller rating / sold count
    - Condition
@@ -71,7 +71,7 @@ Finds the most advantageous deals for any product request, restricted to Vietnam
 ## Hard Rules
 
 - Vietnam only. Ignore or clearly label any non-Vietnamese offer.
-- Currency: VND. Never convert unless asked.
+- Currency: AUD. Convert from VND using a recent rate (state the approximate rate used). Show AUD as primary.
 - Do not invent prices, links, or voucher codes. If unknown, state “not found”.
 - Prefer free-shipping or low-shipping options for Hanoi delivery.
 - Never attempt login to any marketplace.
