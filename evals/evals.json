@@ -1,0 +1,20 @@
+{
+  "skill": "vietnam-deal-finder",
+  "test_cases": [
+    {
+      "name": "laptop_deal",
+      "input": "Find the best deal on a mid-range laptop in Vietnam under 15 million VND",
+      "assertions": ["Searches Shopee/Lazada/Tiki", "Returns VND prices", "Suggests alternatives if any", "Looks for vouchers"]
+    },
+    {
+      "name": "discount_codes",
+      "input": "Any current mã giảm giá for Shopee or Lazada on wireless earbuds?",
+      "assertions": ["Searches voucher terms", "Notes conditions if found", "Vietnam only"]
+    },
+    {
+      "name": "cheaper_alternative",
+      "input": "I want a 55-inch TV, find cheaper alternatives to the Samsung model",
+      "assertions": ["Compares similar TVs", "Ranks by total cost", "Provides links"]
+    }
+  ]
+}

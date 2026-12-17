@@ -1,0 +1,10 @@
+{
+  "skill": "vietnam-deal-finder",
+  "test_cases": [
+    {"input": "best deals on a rice cooker in Vietnam", "should_trigger": true},
+    {"input": "find cheaper alternatives for this iPhone on Shopee", "should_trigger": true},
+    {"input": "mã giảm giá Lazada laptop", "should_trigger": true},
+    {"input": "what's the weather in Hanoi", "should_trigger": false},
+    {"input": "best deals on Amazon US", "should_trigger": false}
+  ]
+}
